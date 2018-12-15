@@ -5,10 +5,15 @@ some people may have the need to upgrade the firmware of the raspberry but are o
 1. Go to the Control Panel of your Windows Machine and open the Programs and Features submenu. Click on add Windows feature and choose the Linux subsystem. After that, you have to reboot your machine.
 2. Go to the Microsoft Store and install the ubuntu subsystem.
 3. Open the ubuntu app on windows, you have to set it up correctly, if you see the ubuntu dash, you have everything you need.
-4. Install binutils: `sudo apt-get install binutils`
+4. Install binutils
+```
+sudo apt-get install binutils
+```
 5. As your windows machine has to be able to read/write to ext4 based filesystems, you have to install a driver like the ext2fsd one you can find here: https://sourceforge.net/projects/ext2fsd/
-6. Now you can install the rpi-update utility by running `sudo curl -L --output /usr/bin/rpi-update https://raw.githubusercontent.com/Hexxeh/rpi-update/master/rpi-update && sudo chmod +x /usr/bin/rpi-update
-`
+6. Now you can install the rpi-update utility by running
+```
+sudo curl -L --output /usr/bin/rpi-update https://raw.githubusercontent.com/Hexxeh/rpi-update/master/rpi-update && sudo chmod +x /usr/bin/rpi-update
+```
 7. As you may know, you can mount your windows drives by running the following command:
 ```
 sudo mkdir /mnt/x
