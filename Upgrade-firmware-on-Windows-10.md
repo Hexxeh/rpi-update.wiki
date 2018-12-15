@@ -17,7 +17,7 @@ sudo curl -L --output /usr/bin/rpi-update https://raw.githubusercontent.com/Hexx
 7. As you may know, you can mount your windows drives by running the following command:
 ```
 sudo mkdir /mnt/x
-sudo mount drvfs,rw X: /mnt/x
+sudo mount -t drvfs,rw X: /mnt/x
 ```
 You have to do this for both partitions, the root and the boot partition of your raspberry pi sd card. In my case, I mounted D: and E:. However, running the following command did not work for me:
 ```
